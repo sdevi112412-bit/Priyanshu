@@ -1,2 +1,2 @@
-# Priyanshu
+# fitness-club
 Hy! Welcome 
